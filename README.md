@@ -10,9 +10,15 @@ melodies, or control external instruments. See
 ## Installation
 
 1. Copy the complete beta package folder to `/userdata/roms/ports/`.
-2. Keep `PokeSequencer.sh`, the executable, `assets/` and `samples/` together.
+2. Keep `PokeSequencer.sh`, the executable, `assets/`, `samples/` and
+   `patches/` together. The PokeFM SysEx banks in `patches/PokeFM/` are needed
+   for the factory voices and patch browser.
 3. Refresh the game list or restart EmulationStation, then open PokeSequencer
    from **Ports**.
+
+When updating from V2.10, copy the new `assets/` and `patches/` folders along
+with the executable; keep your existing `saves/` folder. The older package does
+not include the V2 GUI artwork or bundled PokeFM SysEx banks.
 
 Projects, drumkits and patches are stored in `PokeSequencer/saves/`. Keep and
 back up this folder and your samples when updating or reinstalling. Do not
@@ -24,7 +30,8 @@ PANTA-DEMOLOOP V2 is included in `saves/projects/project-01.pseq`, with a
 backup in `factory-projects/`. When updating, retain your existing saves rather
 than replacing them with the bundled folder. If migrating an old slot 1 on a
 fresh installation, move the bundled slot 1 aside first; existing slots take
-precedence over legacy imports.
+precedence over legacy imports. On launch, the bundled demo is restored to slot
+1 only if that slot is missing; an existing project is never overwritten.
 
 ## Getting started
 
@@ -246,6 +253,8 @@ PokeFM has six operators and imports DX7-compatible single voices and 32-voice
 SysEx banks, including Dexed exports. Put `.syx` files in `patches/PokeFM/`,
 then open **PATCH** in the PokeFM menu. Choose a file first, then a voice from
 a multi-voice file; A returns to the file list. Single voices load directly.
+On the PokeFM menu's **PATCH** row, hold B and press left/right to quickly step
+through the SysEx voices.
 New projects start with PIANO 1 from `rom1a.syx`. Invalid files are reported
 and skipped; out-of-range values in otherwise valid banks are clamped and
 reported.

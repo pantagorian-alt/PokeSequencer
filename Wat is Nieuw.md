@@ -8,6 +8,14 @@
   als Anbernic en controleert de GLIBC-compatibiliteitsgrens.
 - Mono/stereo-opname via een door ALSA aangeboden ingebouwde microfoon
   toegevoegd, zonder monitoring; USB-aansluitmeldingen blijven werken.
+- Snel bladeren door SysEx-klanken in het PokeFM-menu toegevoegd met B+
+  links/rechts.
+- Alle 13 fabrieks-SysEx-banken opgenomen in het pakket; een ontbrekende
+  bankbibliotheek wordt nu zichtbaar in de patchbrowser.
+- De meegeleverde demo wordt hersteld als projectslot 1 ontbreekt, zonder een
+  bestaand project te vervangen.
+- Terugvalweergave voor de rotary-knop toegevoegd en de vierkante beat-arcering
+  op sequencerstappen in alle thema's door afgeronde arcering vervangen.
 
 ## V2.10
 

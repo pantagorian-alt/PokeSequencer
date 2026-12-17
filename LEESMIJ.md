@@ -10,9 +10,15 @@ zie [Wat is Nieuw](./Wat%20is%20Nieuw.md).
 ## Installeren
 
 1. Kopieer de volledige beta-pakketmap naar `/userdata/roms/ports/`.
-2. Laat `PokeSequencer.sh`, het programma, `assets/` en `samples/` samen staan.
+2. Laat `PokeSequencer.sh`, het programma, `assets/`, `samples/` en `patches/`
+   samen staan. De PokeFM-SysEx-banken in `patches/PokeFM/` zijn nodig voor de
+   fabrieksklanken en patchbrowser.
 3. Vernieuw de gamelijst of herstart EmulationStation en open PokeSequencer
    vanuit **Ports**.
+
+Werk je bij vanaf V2.10, kopieer dan naast het programma ook de nieuwe mappen
+`assets/` en `patches/`; behoud je bestaande map `saves/`. Het oudere pakket
+bevat niet de V2-GUI-afbeeldingen of de meegeleverde PokeFM-SysEx-banken.
 
 Projecten, drumkits en patches staan in `PokeSequencer/saves/`. Bewaar deze
 map en je samples bij updates en maak er een back-up van. Overschrijf bij
@@ -24,7 +30,9 @@ PANTA-DEMOLOOP V2 staat in `saves/projects/project-01.pseq`, met een
 reservekopie in `factory-projects/`. Behoud bij updates je bestaande saves in
 plaats van de meegeleverde map eroverheen te kopiëren. Wil je bij een nieuwe
 installatie een oud slot 1 importeren, zet dan eerst het meegeleverde slot 1
-opzij: bestaande slots gaan voor op import uit de oude locatie.
+opzij: bestaande slots gaan voor op import uit de oude locatie. Bij het starten
+wordt de meegeleverde demo alleen teruggezet naar slot 1 als dat slot ontbreekt;
+een bestaand project wordt nooit overschreven.
 
 ## Snel beginnen
 
@@ -264,6 +272,8 @@ Losse klanken worden direct geladen. Nieuwe projecten starten met PIANO 1 uit
 `rom1a.syx`. Ongeldige bestanden worden gemeld en overgeslagen; waarden buiten
 bereik in verder geldige banken worden begrensd en gemeld. De synthese is een benadering: geïmporteerde
 klanken kunnen anders klinken dan op het oorspronkelijke instrument of in Dexed.
+Houd op de **PATCH**-regel in het PokeFM-menu B vast en druk links/rechts om
+snel door de SysEx-klanken te bladeren.
 Wissel in het parameterscherm met L/R (Q/E) van pagina en met X tussen GLOBAL
 en operator 1–6. Houd B vast en gebruik de D-pad om een instelling te wijzigen.
 Met de muis kun je op de groep of pagina-indicator klikken. GLOBAL bevat onder
