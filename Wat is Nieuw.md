@@ -1,5 +1,14 @@
 # Wat is Nieuw
 
+## V2.15 Beta
+
+- Fullscreen KNULLI-uitvoer en SDL-schaling op basis van de logische resolutie
+  toegevoegd voor de Anbernic RG40XXV en TrimUI Brick.
+- Buildtarget `make trimui` toegevoegd; gebruikt dezelfde ARM64-KNULLI-build
+  als Anbernic en controleert de GLIBC-compatibiliteitsgrens.
+- Mono/stereo-opname via een door ALSA aangeboden ingebouwde microfoon
+  toegevoegd, zonder monitoring; USB-aansluitmeldingen blijven werken.
+
 ## V2.10
 
 - De bijgewerkte PANTA-DEMOLOOP V2 meegeleverd, inclusief reservekopie.

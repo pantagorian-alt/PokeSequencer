@@ -1,12 +1,15 @@
-# PokeSequencer V2.10
+# PokeSequencer V2.15 Beta
 
-PokeSequencer is een groovebox en MIDI-sequencer voor de Anbernic RG40XXV met
-KNULLI. Maak drumritmes, baslijnen en melodieën, of stuur externe instrumenten
-aan. Voor wijzigingen per versie, zie [Wat is Nieuw](./Wat%20is%20Nieuw.md).
+PokeSequencer is een groovebox en MIDI-sequencer voor de Anbernic RG40XXV en
+TrimUI Brick met KNULLI. De 640×480-logische interface schaalt naar de
+schermresolutie. Beide apparaten hebben een 4:3-scherm, zodat de interface
+het scherm vult zonder beeldverhoudingsbalken. Maak drumritmes, baslijnen en
+melodieën, of stuur externe instrumenten aan. Voor wijzigingen per versie,
+zie [Wat is Nieuw](./Wat%20is%20Nieuw.md).
 
 ## Installeren
 
-1. Kopieer de volledige map `PokeSequencer` naar `/userdata/roms/ports/`.
+1. Kopieer de volledige beta-pakketmap naar `/userdata/roms/ports/`.
 2. Laat `PokeSequencer.sh`, het programma, `assets/` en `samples/` samen staan.
 3. Vernieuw de gamelijst of herstart EmulationStation en open PokeSequencer
    vanuit **Ports**.
@@ -347,13 +350,21 @@ snelheid. Als transport al loopt, start dit direct; na opnieuw starten van
 transport speelt de sample opnieuw. Een granular- of granular-FX-instelling
 wijzigen verlaat Normal Play. De gekozen sample en trackmixer blijven behouden.
 
-Voor opnemen via een class-compliant USB-ingang schakel je eerst
-**OPTIONS → USB AUDIO IN** in. Kies daarna **RECORD USB AUDIO** in het
-granular-menu. Druk op B om te stoppen (of wacht op de limiet van 30 seconden).
-Kies in het trimscherm START of END en houd B + D-pad vast om de grenzen te
-verplaatsen. Kies **NAME AND SAVE** om het geselecteerde deel als stereo-WAV
-op te slaan, of A / **DISCARD** om het weg te gooien. Bestaande bestanden
-worden niet overschreven. Opnemen is geen live granular-verwerking.
+Als KNULLI een ingebouwde mono- of stereomicrofoon als ALSA-captureapparaat
+beschikbaar maakt, toont het granular-menu automatisch **RECORD MIC MONO** of
+**RECORD MIC STEREO**. Deze microfoonopname wordt niet meegeluisterd; zo
+voorkomen we feedback en monitorvertraging. Dit is de standaardbron voor
+opnemen; zodra USB AUDIO IN aanstaat, neemt het granular-menu USB-audio op.
+Zonder gedetecteerde interne microfoon blijft de microfoonoptie uit.
+
+Voor opnemen via USB schakel je eerst **OPTIONS → USB AUDIO IN** in. Kies
+daarna **RECORD USB AUDIO** in het granular-menu. USB-audio blijft zoals
+voorheen wel gemonitord. Druk op B om een opname te stoppen (of wacht op de
+limiet van 30 seconden). Kies in het trimscherm START of END en houd B + D-pad
+vast om de grenzen te verplaatsen. Kies **NAME AND SAVE** om het geselecteerde
+deel als stereo-WAV op te slaan, of A / **DISCARD** om het weg te gooien.
+Bestaande bestanden worden niet overschreven. Opnemen is geen live
+granular-verwerking.
 MP3-decodering gebruikt minimp3 (CC0).
 
 ## MIDI en audio
@@ -364,14 +375,16 @@ ontvangende instrument. MIDI-tracks sturen noten, maar maken zelf geen geluid.
 Sluit de audio-uitgang van het externe instrument apart aan, of gebruik
 **OPTIONS → USB AUDIO IN** voor een class-compliant USB-audio-ingang van
 bijvoorbeeld een synth, interface of microfoon. De ingang wordt met de gekozen
-audio-uitgang gemengd en staat bij het starten uit. Sluit één USB-audio-ingang
-tegelijk aan; bij geen of meerdere ingangen verschijnt een melding. Het
-apparaat moet een ALSA-capture-ingang aanbieden. De vertraging hangt af van
-apparaat en systeem. USB-meeluisteren gebruikt een kleine buffer en
-klokdriftcorrectie om gekraak te verminderen; dit voegt enige vertraging toe.
-Opnames gebruiken de opgenomen audio, niet de monitor-resampling of het
-meeluistervolume. Gebruik een koptelefoon en begin zacht om rondzingen te
-voorkomen; schakel USB-audioloopback van het instrument zo nodig uit.
+audio-uitgang gemengd en staat bij het starten uit; bij aansluiten verschijnt
+een melding. Sluit één USB-audio-ingang tegelijk aan; bij geen of meerdere
+ingangen verschijnt een melding. Het apparaat moet een ALSA-capture-ingang
+aanbieden. De vertraging hangt af van apparaat en systeem. USB-meeluisteren
+gebruikt een kleine buffer en klokdriftcorrectie om gekraak te verminderen;
+dit voegt enige vertraging toe. De ingebouwde microfoon wordt niet gemonitord
+en kan dus niet via de speakers rondzingen. USB-opnames gebruiken de
+opgenomen audio, niet de monitor-resampling of het meeluistervolume. Gebruik
+een koptelefoon en begin zacht om feedback van gemonitorde USB-inputs te
+voorkomen.
 
 In **OPTIONS** gebruikt **MIDI Clock: INTERNAL** het eigen tempo en verstuurt
 Start, Stop en MIDI Clock. **EXTERNAL** volgt een externe MIDI-klok en

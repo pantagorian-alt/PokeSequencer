@@ -1,12 +1,15 @@
-# PokeSequencer V2.10
+# PokeSequencer V2.15 Beta
 
-PokeSequencer is a groovebox and MIDI sequencer for the Anbernic RG40XXV
-running KNULLI. Make drum patterns, bass lines and melodies, or control
-external instruments. See [What's New](./What's%20New.md) for version history.
+PokeSequencer is a groovebox and MIDI sequencer for the Anbernic RG40XXV and
+TrimUI Brick running KNULLI. Its 640×480 logical interface scales to the
+display resolution. Both devices use a 4:3 display, so the interface fills
+the screen without aspect-ratio bars. Make drum patterns, bass lines and
+melodies, or control external instruments. See
+[What's New](./What's%20New.md) for version history.
 
 ## Installation
 
-1. Copy the complete `PokeSequencer` folder to `/userdata/roms/ports/`.
+1. Copy the complete beta package folder to `/userdata/roms/ports/`.
 2. Keep `PokeSequencer.sh`, the executable, `assets/` and `samples/` together.
 3. Refresh the game list or restart EmulationStation, then open PokeSequencer
    from **Ports**.
@@ -328,12 +331,20 @@ transport is already running, it starts immediately; restarting transport
 plays it again. Changing a granular or granular FX setting exits Normal Play.
 The selected sample and track mixer settings are preserved.
 
+If KNULLI exposes a built-in mono or stereo microphone as an ALSA capture
+device, the granular menu offers **RECORD MIC MONO** or **RECORD MIC STEREO**
+automatically. Microphone recording is not monitored, avoiding feedback and
+monitor latency. This is the default recording input; when USB AUDIO IN is
+enabled, the granular menu instead records the USB input. Without a detected
+microphone, the microphone option stays unavailable.
+
 To record a class-compliant USB input, first enable **OPTIONS → USB AUDIO
-IN**, then choose **RECORD USB AUDIO** in the granular menu. Press B to stop
-(or recording stops at 30 seconds). On the trim screen select START or END and
-hold B + D-pad to move the boundaries; choose **NAME AND SAVE** to save the
-selection as a stereo WAV, or A / **DISCARD** to discard it. Existing files
-are never overwritten. Recording is not live granular processing.
+IN**, then choose **RECORD USB AUDIO** in the granular menu. USB input remains
+monitored as before. Press B to stop either recording (or recording stops at
+30 seconds). On the trim screen select START or END and hold B + D-pad to move
+the boundaries; choose **NAME AND SAVE** to save the selection as a stereo
+WAV, or A / **DISCARD** to discard it. Existing files are never overwritten.
+Recording is not live granular processing.
 MP3 decoding uses minimp3 (CC0).
 
 ## MIDI and audio
@@ -343,13 +354,15 @@ be needed. Set each MIDI track to the receiving instrument's channel. MIDI
 tracks send notes but do not produce sound themselves; connect the external
 instrument's audio output separately, or use **OPTIONS → USB AUDIO IN**
 for a class-compliant USB audio input such as a synth, interface or microphone.
-The input is mixed into the selected output and starts disabled. Connect only
-one USB audio input at a time; an error is shown if none or several are found.
-Devices must expose an ALSA capture input. Latency depends on the device and
-system. USB monitoring uses a small buffer and compensates for clock drift to
-reduce crackling; this adds some latency. Recordings use the captured audio,
-not the monitor resampling or volume. Use headphones and start at a low volume
-to avoid microphone feedback;
+The input is mixed into the selected output and starts disabled; a prompt
+appears when a USB capture device is connected. Connect only one USB audio
+input at a time; an error is shown if none or several are found. Devices must
+expose an ALSA capture input. Latency depends on the device and system. USB
+monitoring uses a small buffer and compensates for clock drift to reduce
+crackling; this adds some latency. Built-in microphone recording bypasses the
+monitor path, so the mic is never fed back to the speakers. Recordings use the
+captured audio, not USB monitor resampling or volume. Use headphones and start
+at a low volume to avoid feedback from monitored USB inputs;
 disable an instrument's USB audio loopback if it feeds the output back.
 
 In **OPTIONS**, **MIDI Clock: INTERNAL** uses the app's tempo and sends
