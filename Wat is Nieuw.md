@@ -8,6 +8,7 @@
   als Anbernic en controleert de GLIBC-compatibiliteitsgrens.
 - Mono/stereo-opname via een door ALSA aangeboden ingebouwde microfoon
   toegevoegd, zonder monitoring; USB-aansluitmeldingen blijven werken.
+- CR-78- en Lo-Fi-drumsamplekits toegevoegd.
 - Snel bladeren door SysEx-klanken in het PokeFM-menu toegevoegd met B+
   links/rechts.
 - Alle 13 fabrieks-SysEx-banken opgenomen in het pakket; een ontbrekende

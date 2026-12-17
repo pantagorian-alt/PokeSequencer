@@ -8,6 +8,7 @@
   runtime build and checks the GLIBC compatibility limit.
 - Added automatic mono/stereo built-in microphone recording when exposed by
   ALSA, without monitoring; USB input hotplug notifications remain available.
+- Added CR-78 and Lo-Fi drum sample kits.
 - Added quick SysEx voice browsing in the PokeFM menu with hold-B + left/right.
 - Included all 13 factory SysEx banks in the package and made a missing bank
   library visible in the patch browser.
