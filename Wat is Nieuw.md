@@ -1,26 +1,106 @@
 # Wat is Nieuw
 
-## V1.66 Beta
+## V2.15 Beta
 
-- Zelf getekende cassette en bandrecorder toegevoegd; het regenachtige
-  koffiehuis is vernieuwd.
-- Grains duren maximaal vier seconden, lopen voorbij slicegrenzen en hebben
-  maximaal vier gelijktijdige lagen. Houd X bij SAMPLE vast voor een voorbeeld.
-- Random flow varieert meerdere instellingen op het projecttempo; Wow & Flutter
-  bewerkt nu de samengevoegde grains.
-- Wow & Flutter en een Tracking-schakelaar voor af en toe bandachtig
-  achteruit afspelen toegevoegd aan granular.
-- Volumestappen in de hoofdmixer zijn nu 1% horizontaal en 10% verticaal.
-- Samplekick-pitch toont nu aanpassingen in cents; synthdrumwijzigingen werken
-  direct door op spelende stemmen.
-- De pianorol vergroot en toont maximaal 16 stappen per pagina.
-- Mute en solo voor instrumentkanalen in de hoofdmixer toegevoegd.
-- Sampledrumkits 808, Acoustic en Linndrum toegevoegd; eigen kits kunnen via
-  mappen in `samples/drum/` worden toegevoegd.
-- Clap toegevoegd aan alle drumkits en effecten per drumstem met X schakelbaar.
-- Samplekits staan vooraan in de kitkeuze; sample-decay is ook bij korte
-  samples duidelijk hoorbaar. Opslaan overschrijft geen WAV-bestanden.
-- De standaard basspatch Gnarly start met Attack op 0%.
+- Fullscreen KNULLI-uitvoer en SDL-schaling op basis van de logische resolutie
+  toegevoegd voor de Anbernic RG40XXV en TrimUI Brick.
+- Buildtarget `make trimui` toegevoegd; gebruikt dezelfde ARM64-KNULLI-build
+  als Anbernic en controleert de GLIBC-compatibiliteitsgrens.
+- Mono/stereo-opname via een door ALSA aangeboden ingebouwde microfoon
+  toegevoegd, zonder monitoring; USB-aansluitmeldingen blijven werken.
+- CR-78- en Lo-Fi-drumsamplekits toegevoegd.
+- Snel bladeren door SysEx-klanken in het PokeFM-menu toegevoegd met B+
+  links/rechts.
+- Alle 13 fabrieks-SysEx-banken opgenomen in het pakket; een ontbrekende
+  bankbibliotheek wordt nu zichtbaar in de patchbrowser.
+- De meegeleverde demo wordt hersteld als projectslot 1 ontbreekt, zonder een
+  bestaand project te vervangen.
+- Terugvalweergave voor de rotary-knop toegevoegd en de vierkante beat-arcering
+  op sequencerstappen in alle thema's door afgeronde arcering vervangen.
+
+## V2.10
+
+- De bijgewerkte PANTA-DEMOLOOP V2 meegeleverd, inclusief reservekopie.
+- De meegeleverde granular-samples vervangen door de vier actuele Anbernic-samples.
+
+## V2.08
+
+- Options toegevoegd met MIDI/USB, thema, about en blijvende A/B-spiegeling.
+- Drumswing en accentstappen toegevoegd, evenals PokeSynth Noise.
+- Pitch-envelope van PokeFM vervangen door acht klankvormende macro's.
+- Random Smart vervangen door Random + Smartbeat met beatgerichte graingrootte.
+- Random + Smartbeat varieert vooral korte en middelgrote maatvaste grains,
+  inclusief gepuncteerde ritmes, met af en toe een lange grain; vier ritmepresets
+  schakelen mee met het aantal slices en gebruiken maximaal 64 stappen.
+- Drumaccenten duidelijker hoorbaar gemaakt; gewone stappen blijven normaal.
+- Graingrootte met stappen van 50/150 ms en veiligere samplekeuze toegevoegd.
+- PANTA DEMO-LOOP V2 meegeleverd zonder bestaande projectsaves te overschrijven.
+
+- Sidechainsterkte en een British-compressormodus voor drums toegevoegd.
+- Compressorgevoeligheid en optisch geïnspireerde respons verbeterd, Bass-preset,
+  krachtigere drumcompressie en subtiele LA-2A-geïnspireerde verzadiging toegevoegd.
+- Paginakopie en handmatige paginakeuze in de pianorol toegevoegd; een volledig
+  patroon plakken neemt nu ook de patroonlengte over.
+- Performance-knoppen en voortgangslampjes gecorrigeerd.
+- Maximaal zes tracks zichtbaar in de lijst; drum-FX blijft in de mixer.
+- Per ongeluk een drumkit wisselen door alleen B te drukken voorkomen.
+
+## V2.06
+
+- Audioreactieve Mirror EQ toegevoegd en de zeven screensavers opnieuw geordend.
+- Oscilloscoop vernieuwd met een randloos, oud en gebogen CRT-beeld.
+- Cassette en bandrecorder starten en stoppen geleidelijk.
+
+## V2.04
+
+- Het tekstlogo in de headers iets dichter bij de paginatitel geplaatst.
+- Duidelijke vierstapsgroepen terug in de pianorol en meer contrast in OP-Who?.
+- Eerste fabriekspatch heet Basic Bass Patch; oude slot-1- en legacy-saves
+  blijven met X en Y bereikbaar in de PokeSynth-laadlijst.
+- Na laden van kits, patches en SysEx-stemmen opent direct de editor.
+- Beatgesynchroniseerde granular-flow Random Smart toegevoegd.
+- Dubbele sidechainregelaars uit parameterpagina's verwijderd.
+- Performance-pads vernieuwd, met staplampjes en X/Y voor mute/solo.
+- Patroonlengtes 4, 8 en 48 toegevoegd, tekstlogo in headers vernieuwd en
+  play/pauze en rotary's in Hellfire en OP-Who? gecorrigeerd.
+
+- Leesbaarder lettertype, duidelijke rotary-selectie en vierstapsgroepen.
+- Twee nieuwe thema's: Hellfire en OP-Who?.
+- Drie FX-pagina's met flanger, compressie en afzonderlijke shimmer.
+- PokeFM opent met Piano 1 en bladert per SysEx-bestand.
+- Nieuwe PokeSynth-fabriekspatches en Basic Synth Kit.
+- Audioreactieve oscilloscoop en vernieuwd spectrumlandschap.
+- Performance-indicatoren verplaatst en dubbele BPM verwijderd.
+
+## V2.02
+
+- De verouderde Wavetable-track en samplemap verwijderd; nieuwe projecten gebruiken PokeFM.
+
+## V2.0
+
+**Een grote update is er!** PokeSequencer heeft een nieuwe uitstraling en
+krachtige nieuwe instrumenten om muziek mee te maken en uit te voeren.
+
+- De bassynth uitgebreid tot PokeSynth met twee oscillatoren en drie parameterpagina's.
+- PokeFM toegevoegd met zes operators, eigen parameterpagina's en import van DX7/Dexed-SysEx.
+- Tape Machine, Studio Forge en Ion Console toegevoegd als nieuwe thema's.
+- Audioreactieve visualizer-screensaver toegevoegd.
+- Opstartanimatie van vier seconden met een geleidelijk verschijnend logo en draaiende leds.
+- Meegeleverde voorbeeldprojecten verwijderd.
+
+## V1.75
+
+- Screensaver start na 15 seconden.
+- Performance Mode toegevoegd met een vakje per track; tijdens het afspelen
+  worden wijzigingen bij de volgende maat toegepast en blijft de screensaver uit.
+- Granular uitgebreid met sidechain, langere grains, lagen, ritmepresets,
+  samplevoorbeelden, Random flow, Wow & Flutter en Tracking.
+- Pianorol verbeterd met noten verwijderen, MIDI-testnoten en 16 stappen per pagina.
+- Samplekits 808, Acoustic en Linndrum, eigen kits, clap en effecten per
+  drumstem toegevoegd.
+- Mute/solo en beatindicatie aan de mixer toegevoegd; volume- en
+  drumpitchbediening verbeterd. Audio IN-mute/solo beïnvloedt ook MIDI.
+- USB-verbindingsinformatie verbeterd en bevestiging bij Clear Project hersteld.
 
 ## V1.64 Beta
 
@@ -37,7 +117,7 @@
 
 ## V1.60 Beta
 
-- De Synthwave-auto blijft na het inhalen op de nieuwe weghelft rijden.
+- Synthwave-screensaver aangepast.
 
 ## V1.58 Beta
 
@@ -77,8 +157,7 @@
   verandert mee.
 - Pianorol-testnoten zijn ook tijdens afspelen hoorbaar; gelijke bass-detune
   keert terug naar het schone, gelijklopende geluid.
-- Outsequenced! gebruikt 256×256-afbeeldingen voor zon, palmen en weg, een
-  ronde zon en rijstrookbewust verkeer.
+- Outsequenced!-screensaver aangepast.
 - Oudere projecten worden geladen met de nieuwe granular-track ertussen.
 - Hoofd-, drum-, bass- en wavetablemenu opnieuw ingedeeld; bass PATCH opent
   de patchbibliotheek. Granular staat in de hoofdmixer.
@@ -95,23 +174,14 @@
 
 - Een ARM64-buildprobleem opgelost waardoor het programma op KNULLI niet kon starten.
 - MIDI Clock en de USB-MIDI-verbindingsstatus staan nu in het nieuwe submenu.
-- Dust Circuit en Glass Pulse hebben duidelijker verschillende drumklanken en
-  fabrieksinstellingen; de overige kenmerken van Afterglow blijven behouden.
-- De kick heeft een snellere beginsweep en toont de dichtstbijzijnde noot en
-  afwijking in cents, met continue fijn- en grofregeling.
-- Pad gebruikt een geloopte CC0-opname van een gestreken cello, een zachtere
-  attack en lange sustain.
-- De faders en dBFS-meters in de hoofdmixer zijn verticaal; de tekst van Delay
-  Ping-pong is even groot als de andere effectteksten.
-- Shimmer verschuift afzonderlijke noten en akkoorden polyfoon een octaaf
-  omhoog, zonder een toonsoort te hoeven bepalen.
+- Drumklanken en kickstemming verbeterd; Pad-sample aangepast.
+- Mixer, effecten en polyfone Shimmer verbeterd.
 
 ## V1.14 Beta
 
 ### Toegevoegd
 
-- PANTA-screensaver met een om de verticale as draaiende N en planeet, die
-  versnellen op de beat, en sterren die op de beat schitteren.
+- PANTA-screensaver toegevoegd.
 
 ### Gewijzigd
 
@@ -126,8 +196,6 @@
   of pianorolnoten van de geselecteerde track.
 - Gepunteerde delaywaarden (D), zoals 1/8D, en een afzonderlijke Reverb Tail
   voor de lengte van de nagalm. Delay Tail blijft de delayherhalingen regelen.
-- Af en toe bliksem op de beat in het regenachtige koffiehuis, met een analoge
-  klok die de systeemtijd volgt.
 
 ### Gewijzigd
 
@@ -140,8 +208,6 @@
   Baby Blues.
 - De effectregelaars zijn overzichtelijker gegroepeerd: de afzonderlijke
   delay- en reverb-Tail staan onder hun eigen effect.
-- De man en de kat zijn uit de koffiehuisanimatie verwijderd; het raam met
-  regen en het stomende koffiekopje blijven.
 
 ## V1.1 Beta
 
@@ -159,8 +225,7 @@
   wavetable-sample verschijnt in de trackbalk.
 - Bananarama kreeg de kleuren van de mockups; het eerdere thema heet Radiation.
   De GUI kreeg afgeronde hoeken en consistentere toetsenhulp.
-- De Outsequenced!-animatie kreeg gedetailleerdere voertuigen. Play/pause laat
-  de screensaver open; de Nederlandse-vlaganimatie is verwijderd.
+- Screensaverbediening aangepast; Nederlandse-vlagscreensaver verwijderd.
 
 ## Tussen V1.01 en V1.1: tussentijdse updates
 
