@@ -1,5 +1,41 @@
 # Wat is Nieuw
 
+## V2.16 Beta
+
+- D-pad omhoog verhoogt nu en omlaag verlaagt waardes van rotaries (grote stappen).
+- Compressor opnieuw gebouwd: duwt drums er duidelijk bovenuit en maakt alles
+  zwaarder met automatische makeup-gain; elke preset (drums, pads, lead, keys,
+  arp, bass) heeft een eigen EQ. Drumsamples met FX uit in de drummixer worden
+  nu altijd gecomprimeerd.
+- Schonere reverb en shimmer op alle effectkanalen (geen gekraak meer).
+- PokeFM Attack/Decay/Sustain/Release draaien nu met de klok mee (0-100%) zoals
+  Brightness; Sustain kraakt niet meer.
+- PokeFM start nu met Piano 1 uit `rom1a.syx`; INIT Voice is verwijderd. Als die
+  bank ontbreekt, wordt de eerste beschikbare voice gebruikt. Zonder SysEx-voices
+  blijft PokeFM stil en verschijnt een melding dat patches ontbreken.
+- Pianoroll: noten langer dan 16 steps kunnen over meerdere pagina's worden
+  getrokken (pagina schuift mee) en klinken als één noot.
+- De pianorol-preview start direct bij het indrukken van de knop. Velocity
+  bepaalt nu ook het volume van PokeSynth-bass, naast FM-, granular- en MIDI-noten.
+- Pianoroll: houd B ingedrukt + D-pad omhoog/omlaag voor velocity in stappen van
+  5%; het percentage staat onderin en wordt meegekopieerd bij kopiëren/plakken.
+- Pianoroll onthoudt de laatste nootlengte en velocity tot je de pianoroll sluit.
+- Crashes worden in één bestand gelogd: `error logs/crash-log.txt` (apparaat,
+  OS, tijdstip en reden).
+- Granular: nieuwe flowmodus Fixed Pitch (random flow die jouw pitch, positie
+  en smartbeat behoudt).
+- In Fixed Pitch blijven Wow/Flutter en Tracking handmatig instelbaar; granular
+  shimmer heeft nu een sterkere, een octaaf verschoven galmstaart.
+- Granular: ritmepresets vervangen door een random-knop (X) voor het gekozen
+  aantal slices (4, 8, 16, 32, 64).
+- Granular en drumkits: druk op B op de sample-/kitregel voor een lijst. Houd X
+  ingedrukt in de samplelijst voor een preview. B + links/rechts werkt nog.
+- Basic Synth Kit staat altijd in de drumkitlijst, ook als dit de huidige
+  startkit is. De granular-reverb- en shimmer-return zijn verhoogd zodat ze bij
+  de zachtere grain-uitvoer goed hoorbaar blijven.
+- Drumpresets: Dust Circuit en Glass Pulse zijn nu Analog Boom en Digital
+  Punch; Studio Dry en Crystal Lab (helder, experimenteel) toegevoegd.
+
 ## V2.15 Beta
 
 - Fullscreen KNULLI-uitvoer en SDL-schaling op basis van de logische resolutie

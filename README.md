@@ -1,4 +1,4 @@
-# PokeSequencer V2.15 Beta
+# PokeSequencer V2.16 Beta
 
 PokeSequencer is a groovebox and MIDI sequencer for the Anbernic RG40XXV and
 TrimUI Brick running KNULLI. Its 640×480 logical interface scales to the
